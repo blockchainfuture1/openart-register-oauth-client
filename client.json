@@ -1,0 +1,8 @@
+{
+  "client_name": "openart-register",
+  "client_uri": "https://github.com/blockchainfuture1",
+  "redirect_uris": ["https://openart-register.local/oauth/callback"],
+  "token_endpoint_auth_method": "none",
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"]
+}
