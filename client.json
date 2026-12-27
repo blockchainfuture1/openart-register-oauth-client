@@ -1,5 +1,5 @@
 {
-    "client_id":  "https://cdn.jsdelivr.net/gh/blockchainfuture1/openart-register-oauth-client@SHA/client.json",
+    "client_id":  "https://cdn.jsdelivr.net/gh/blockchainfuture1/openart-register-oauth-client@main/client.json",
     "client_name":  "openart-register",
     "client_uri":  "https://github.com/blockchainfuture1",
     "redirect_uris":  [
